@@ -35,7 +35,7 @@ jobs:
           targets: wasm32v1-none
 
       - name: Setup Stellar CLI
-        uses: stellar/stellar-cli@v28.1.0
+        uses: stellar/stellar-cli@v30.0.1
 
       - name: Install JavaScript dependencies
         run: pnpm install --frozen-lockfile
